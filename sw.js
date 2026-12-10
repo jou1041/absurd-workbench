@@ -1,4 +1,4 @@
-const CACHE = "absurd-workbench-v3";
+const CACHE = "absurd-workbench-v4";
 const FILES = ["./", "index.html", "sync.js", "config.js", "supabase.js", "manifest.webmanifest", "favicon.png", "icon-maskable-512.png", "icon-192.png", "icon-512.png", "icon-180.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener("activate", e => {

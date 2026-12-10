@@ -195,6 +195,8 @@
         /not confirmed/i.test(t) ? "這個 Email 還沒確認，請先點確認信裡的連結。" :
         /already registered/i.test(t) ? "這個 Email 已經有帳號了，請按「登入」。" :
         /Password/i.test(t) ? "密碼至少要 6 個字。" :
+        /Failed to fetch|NetworkError|Load failed/i.test(t) ? "連不到同步伺服器。請確認網路，或暫時關掉擋廣告、翻譯類的擴充功能，再試一次。" :
+        /rate limit|429/i.test(t) ? "嘗試太多次了，請等幾分鐘再試。" :
         "沒成功：" + t;
     }
   });
