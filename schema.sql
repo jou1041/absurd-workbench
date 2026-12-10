@@ -22,6 +22,8 @@ create table if not exists public.games (
 alter table public.notes enable row level security;
 alter table public.games enable row level security;
 
+grant select, insert, update, delete on public.notes, public.games to authenticated;
+
 -- 每個人只能讀寫自己的資料
 drop policy if exists "own notes" on public.notes;
 create policy "own notes" on public.notes for all to authenticated
